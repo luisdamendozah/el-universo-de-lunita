@@ -1,0 +1,182 @@
+[
+  {
+    "id": "original-01",
+    "name": "Princesa de las flores",
+    "category": "Princesas",
+    "src": "dibujos/01.png"
+  },
+  {
+    "id": "original-02",
+    "name": "Princesa de corazones",
+    "category": "Princesas",
+    "src": "dibujos/02.png"
+  },
+  {
+    "id": "original-03",
+    "name": "Castillo de estrellas",
+    "category": "Princesas",
+    "src": "dibujos/03.png"
+  },
+  {
+    "id": "original-04",
+    "name": "Castillo de los corazones",
+    "category": "Princesas",
+    "src": "dibujos/04.png"
+  },
+  {
+    "id": "original-05",
+    "name": "Conejito",
+    "category": "Animalitos",
+    "src": "dibujos/05.png"
+  },
+  {
+    "id": "original-06",
+    "name": "Gatito",
+    "category": "Animalitos",
+    "src": "dibujos/06.png"
+  },
+  {
+    "id": "original-07",
+    "name": "Osito",
+    "category": "Animalitos",
+    "src": "dibujos/07.png"
+  },
+  {
+    "id": "original-08",
+    "name": "Perrito orejón",
+    "category": "Animalitos",
+    "src": "dibujos/08.png"
+  },
+  {
+    "id": "original-09",
+    "name": "Zorrito",
+    "category": "Animalitos",
+    "src": "dibujos/09.png"
+  },
+  {
+    "id": "original-10",
+    "name": "Unicornio estelar",
+    "category": "Fantasía",
+    "src": "dibujos/10.png"
+  },
+  {
+    "id": "original-11",
+    "name": "Mariposa mágica",
+    "category": "Fantasía",
+    "src": "dibujos/11.png"
+  },
+  {
+    "id": "original-12",
+    "name": "Dragón amigable",
+    "category": "Fantasía",
+    "src": "dibujos/12.png"
+  },
+  {
+    "id": "original-13",
+    "name": "Cohete de estrellas",
+    "category": "Espacio",
+    "src": "dibujos/13.png"
+  },
+  {
+    "id": "original-14",
+    "name": "Cohete de corazones",
+    "category": "Espacio",
+    "src": "dibujos/14.png"
+  },
+  {
+    "id": "original-15",
+    "name": "Luna soñadora",
+    "category": "Espacio",
+    "src": "dibujos/15.png"
+  },
+  {
+    "id": "original-16",
+    "name": "Jardín soleado",
+    "category": "Naturaleza",
+    "src": "dibujos/16.png"
+  },
+  {
+    "id": "original-17",
+    "name": "Jardín de nubes",
+    "category": "Naturaleza",
+    "src": "dibujos/17.png"
+  },
+  {
+    "id": "original-18",
+    "name": "Arcoíris",
+    "category": "Naturaleza",
+    "src": "dibujos/18.png"
+  },
+  {
+    "id": "original-19",
+    "name": "Peces del océano",
+    "category": "Naturaleza",
+    "src": "dibujos/19.png"
+  },
+  {
+    "id": "original-20",
+    "name": "Pastel de fiesta",
+    "category": "Dulces",
+    "src": "dibujos/20.png"
+  },
+  {
+    "id": "original-21",
+    "name": "Globos de fiesta",
+    "category": "Fantasía",
+    "src": "dibujos/21.png"
+  },
+  {
+    "id": "original-22",
+    "name": "Robot de corazón",
+    "category": "Espacio",
+    "src": "dibujos/22.png"
+  },
+  {
+    "id": "original-23",
+    "name": "Casita de jardín",
+    "category": "Naturaleza",
+    "src": "dibujos/23.png"
+  },
+  {
+    "id": "original-24",
+    "name": "Caracolito",
+    "category": "Animalitos",
+    "src": "dibujos/24.png"
+  },
+  {
+    "id": "original-25",
+    "name": "Tortuga feliz",
+    "category": "Animalitos",
+    "src": "dibujos/25.png"
+  },
+  {
+    "id": "original-26",
+    "name": "Helado de estrellas",
+    "category": "Dulces",
+    "src": "dibujos/26.png"
+  },
+  {
+    "id": "original-27",
+    "name": "Papalote",
+    "category": "Fantasía",
+    "src": "dibujos/27.png"
+  },
+  {
+    "id": "original-28",
+    "name": "Velero",
+    "category": "Naturaleza",
+    "src": "dibujos/28.png"
+  },
+  {
+    "id": "original-29",
+    "name": "Dinosaurio curioso",
+    "category": "Animalitos",
+    "src": "dibujos/29.png"
+  },
+  {
+    "id": "original-30",
+    "name": "Faro junto al mar",
+    "category": "Naturaleza",
+    "src": "dibujos/30.png"
+  }
+]
