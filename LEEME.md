@@ -1,4 +1,4 @@
-# El universo de Lunita — v1.0.0
+# El universo de Lunita — v1.0.1
 Aplicación web instalable (PWA) para colorear. No usa cuentas infantiles, API externas ni anuncios. Incluye 30 ilustraciones originales y un editor con herramientas de dibujo, relleno, borrado, historial, zoom y exportación.
 
 ## 1. Requisitos
@@ -35,7 +35,7 @@ Aplicación web instalable (PWA) para colorear. No usa cuentas infantiles, API e
 
 ## 5. Gestión de dibujos y respaldo
 - Padres (engranaje): crea un PIN de 4–8 cifras la primera vez. Es un control local de conveniencia, no seguridad fuerte.
-- Selecciona PNG/JPEG/WebP, escribe nombre y categoría y pulsa Agregar dibujo. Usa contornos oscuros cerrados y fondo blanco, con un máximo de 10 MB. Se almacenará localmente, no se subirá a GitHub.
+- Selecciona una o varias imágenes PNG/JPEG/WebP, escribe la categoría (se aplica a todas) y pulsa Agregar dibujos. El nombre es opcional: si lo dejas vacío se usa el del archivo; si lo escribes y eliges varias, se numeran. Usa contornos oscuros cerrados y fondo blanco, con un máximo de 10 MB por imagen. Se almacenará localmente, no se subirá a GitHub.
 - Elimina imágenes importadas desde Padres (también se elimina su progreso).
 - Exportar respaldo guarda un JSON que contiene tus importaciones y creaciones, no el PIN. Guárdalo en Archivos o en almacenamiento seguro de tu preferencia.
 - Restaurar combina los datos; los registros con el mismo ID se reemplazan. No publiques el JSON ni lo compartas con desconocidos.
@@ -48,7 +48,7 @@ Opcional: agregar imágenes originales o con permiso de redistribución a dibujo
 ```json
 {"id":"original-31","name":"Mi dibujo nuevo","category":"Fantasía","src":"dibujos/31.png"}
 ```
-Agrega el archivo a FILES en service-worker.js y cambia CACHE de lunita-v1.0.0 a lunita-v1.0.1. Sube todos los archivos modificados en un mismo commit. Comprueba la publicación, abre la app con internet, espera y vuelve a abrirla para activar la nueva versión. No cambies el nombre del repositorio ni los ID existentes si deseas conservar las creaciones. No subas dibujos privados al catálogo público.
+Agrega el archivo a FILES en service-worker.js y sube el número de versión de CACHE (por ejemplo, de lunita-v1.0.1 a lunita-v1.0.2). Sube todos los archivos modificados en un mismo commit. Comprueba la publicación, abre la app con internet, espera y vuelve a abrirla para activar la nueva versión. No cambies el nombre del repositorio ni los ID existentes si deseas conservar las creaciones. No subas dibujos privados al catálogo público.
 
 ## 7. Herramientas
 Pincel, lápiz, marcador, crayón y acuarela (simulados mediante Canvas), relleno de áreas delimitadas por el dibujo original, borrador que no destruye los contornos, historial de 15 acciones, zoom hasta 250%, herramienta Mover para desplazar el lienzo ampliado, guardado local y exportación PNG. Los pinceles no son un motor de pintura profesional. El relleno puede salir de un área si el contorno tiene huecos.
